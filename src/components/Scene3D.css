@@ -1,0 +1,68 @@
+.scene-3d-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(180deg, var(--dark) 0%, var(--dark-light) 100%);
+}
+
+.scene-3d-container {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  height: 600px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.scene-3d-text {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  z-index: 10;
+  background: rgba(15, 23, 42, 0.8);
+  backdrop-filter: blur(10px);
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+}
+
+.scene-3d-text h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.scene-3d-text p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 768px) {
+  .scene-3d-container {
+    height: 400px;
+  }
+  
+  .scene-3d-text {
+    bottom: 1rem;
+    padding: 0.75rem 1.5rem;
+  }
+  
+  .scene-3d-text h2 {
+    font-size: 1.2rem;
+  }
+  
+  .scene-3d-text p {
+    font-size: 0.8rem;
+  }
+}
+
